@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T10:17:09.441Z",
+  "updatedAt": "2026-11-30T10:49:20.159Z",
   "source": {
     "disposal": "https://chengwaye.com/disposal-forecast",
     "quote": "Yahoo Finance"
@@ -75,8 +75,8 @@
       "upperSlopePct": -0.04,
       "score": 30,
       "level": "C",
-      "institutionalNetLots": 677,
-      "institutionalDateRange": "20261124~20261130",
+      "institutionalNetLots": -210,
+      "institutionalDateRange": "20261118~20261130",
       "institutionalDayCount": 5
     },
     {
@@ -126,8 +126,8 @@
       "upperSlopePct": 0.34,
       "score": 15,
       "level": "C",
-      "institutionalNetLots": 919,
-      "institutionalDateRange": "20261124~20261130",
+      "institutionalNetLots": 136,
+      "institutionalDateRange": "20261118~20261130",
       "institutionalDayCount": 5
     },
     {
@@ -177,8 +177,8 @@
       "upperSlopePct": -0.99,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": -72,
-      "institutionalDateRange": "20261124~20261130",
+      "institutionalNetLots": -42,
+      "institutionalDateRange": "20261118~20261130",
       "institutionalDayCount": 5
     },
     {
@@ -194,8 +194,8 @@
       "upperSlopePct": -3.51,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": -79,
-      "institutionalDateRange": "20261124~20261130",
+      "institutionalNetLots": 1583,
+      "institutionalDateRange": "20261118~20261130",
       "institutionalDayCount": 5
     },
     {
@@ -313,8 +313,8 @@
       "upperSlopePct": -2.21,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": 46,
-      "institutionalDateRange": "20261124~20261130",
+      "institutionalNetLots": 812,
+      "institutionalDateRange": "20261118~20261130",
       "institutionalDayCount": 5
     },
     {
@@ -330,8 +330,8 @@
       "upperSlopePct": -1.08,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": -246,
-      "institutionalDateRange": "20261124~20261130",
+      "institutionalNetLots": 1575,
+      "institutionalDateRange": "20261118~20261130",
       "institutionalDayCount": 5
     },
     {
@@ -347,8 +347,8 @@
       "upperSlopePct": -0.68,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": 1785,
-      "institutionalDateRange": "20261124~20261130",
+      "institutionalNetLots": -3593,
+      "institutionalDateRange": "20261118~20261130",
       "institutionalDayCount": 5
     },
     {
@@ -364,8 +364,8 @@
       "upperSlopePct": -3.83,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": 101,
-      "institutionalDateRange": "20261124~20261130",
+      "institutionalNetLots": 302,
+      "institutionalDateRange": "20261118~20261130",
       "institutionalDayCount": 5
     },
     {
@@ -381,8 +381,8 @@
       "upperSlopePct": -1.83,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": -30,
-      "institutionalDateRange": "20261124~20261130",
+      "institutionalNetLots": 93,
+      "institutionalDateRange": "20261118~20261130",
       "institutionalDayCount": 5
     },
     {
@@ -398,8 +398,8 @@
       "upperSlopePct": -3.6,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": -416,
-      "institutionalDateRange": "20261124~20261130",
+      "institutionalNetLots": -774,
+      "institutionalDateRange": "20261118~20261130",
       "institutionalDayCount": 5
     },
     {
@@ -432,8 +432,8 @@
       "upperSlopePct": -2.65,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": 60,
-      "institutionalDateRange": "20261124~20261130",
+      "institutionalNetLots": 618,
+      "institutionalDateRange": "20261118~20261130",
       "institutionalDayCount": 5
     },
     {
@@ -449,8 +449,8 @@
       "upperSlopePct": -0.84,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": -250,
-      "institutionalDateRange": "20261124~20261130",
+      "institutionalNetLots": -19,
+      "institutionalDateRange": "20261118~20261130",
       "institutionalDayCount": 5
     },
     {
@@ -500,8 +500,8 @@
       "upperSlopePct": -1.7,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": 722,
-      "institutionalDateRange": "20261124~20261130",
+      "institutionalNetLots": -7870,
+      "institutionalDateRange": "20261118~20261130",
       "institutionalDayCount": 5
     },
     {
@@ -517,8 +517,8 @@
       "upperSlopePct": -4.29,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": 1191,
-      "institutionalDateRange": "20261124~20261130",
+      "institutionalNetLots": 1617,
+      "institutionalDateRange": "20261118~20261130",
       "institutionalDayCount": 5
     },
     {
@@ -534,9 +534,9 @@
       "upperSlopePct": -0.31,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": -2,
-      "institutionalDateRange": "20261124~20261130",
-      "institutionalDayCount": 4
+      "institutionalNetLots": -7,
+      "institutionalDateRange": "20261118~20261130",
+      "institutionalDayCount": 3
     },
     {
       "ticker": "4577",
