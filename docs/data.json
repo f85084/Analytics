@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-11-30T10:49:20.159Z",
+  "updatedAt": "2026-11-30T11:21:58.802Z",
   "source": {
     "disposal": "https://chengwaye.com/disposal-forecast",
     "quote": "Yahoo Finance"
   },
   "summary": {
-    "total": 34,
+    "total": 30,
     "levelA": 0,
-    "levelB": 3,
-    "levelC": 31
+    "levelB": 1,
+    "levelC": 29
   },
   "stocks": [
     {
-      "ticker": "5457",
-      "name": "宣德",
+      "ticker": "6190",
+      "name": "萬泰科",
       "market": "OTC",
-      "symbol": "5457.TWO",
-      "fastestDisposal": "12-02 第1次2分",
-      "daysUntilDisposal": 2,
-      "price": 31.65,
-      "bbPosition": 11.19,
-      "smaSlopePct": 2.01,
-      "upperSlopePct": 5.26,
+      "symbol": "6190.TWO",
+      "fastestDisposal": "12-03 第1次2分",
+      "daysUntilDisposal": 3,
+      "price": 73.6,
+      "bbPosition": 12.87,
+      "smaSlopePct": 1.1,
+      "upperSlopePct": 3.95,
       "score": 70,
       "level": "B",
       "institutionalNetLots": null,
@@ -29,55 +29,21 @@
       "institutionalDayCount": null
     },
     {
-      "ticker": "3491",
-      "name": "昇達科",
+      "ticker": "3221",
+      "name": "台嘉碩",
       "market": "OTC",
-      "symbol": "3491.TWO",
-      "fastestDisposal": "11-27",
-      "daysUntilDisposal": -3,
-      "price": 1625,
-      "bbPosition": 10.75,
-      "smaSlopePct": 1.22,
-      "upperSlopePct": 3.2,
-      "score": 70,
-      "level": "B",
-      "institutionalNetLots": null,
-      "institutionalDateRange": null,
-      "institutionalDayCount": null
-    },
-    {
-      "ticker": "7584",
-      "name": "樂意",
-      "market": "OTC",
-      "symbol": "7584.TWO",
-      "fastestDisposal": "11-27",
-      "daysUntilDisposal": -3,
-      "price": 40.2,
-      "bbPosition": 2.26,
-      "smaSlopePct": 1.34,
-      "upperSlopePct": 0.61,
-      "score": 65,
-      "level": "B",
-      "institutionalNetLots": null,
-      "institutionalDateRange": null,
-      "institutionalDayCount": null
-    },
-    {
-      "ticker": "2254",
-      "name": "巨鎧精密-創",
-      "market": "Listed",
-      "symbol": "2254.TW",
-      "fastestDisposal": "12-02 第1次2分",
-      "daysUntilDisposal": 2,
-      "price": 111.5,
-      "bbPosition": 7.03,
-      "smaSlopePct": 0.23,
-      "upperSlopePct": -0.04,
+      "symbol": "3221.TWO",
+      "fastestDisposal": "12-03 第1次2分",
+      "daysUntilDisposal": 3,
+      "price": 39.6,
+      "bbPosition": 4.01,
+      "smaSlopePct": -0.62,
+      "upperSlopePct": -1.76,
       "score": 30,
       "level": "C",
-      "institutionalNetLots": -210,
-      "institutionalDateRange": "20261118~20261130",
-      "institutionalDayCount": 5
+      "institutionalNetLots": null,
+      "institutionalDateRange": null,
+      "institutionalDayCount": null
     },
     {
       "ticker": "3287",
@@ -126,9 +92,9 @@
       "upperSlopePct": 0.34,
       "score": 15,
       "level": "C",
-      "institutionalNetLots": 136,
-      "institutionalDateRange": "20261118~20261130",
-      "institutionalDayCount": 5
+      "institutionalNetLots": 879,
+      "institutionalDateRange": "20261119~20261127",
+      "institutionalDayCount": 4
     },
     {
       "ticker": "5013",
@@ -148,23 +114,6 @@
       "institutionalDayCount": null
     },
     {
-      "ticker": "3672",
-      "name": "康聯訊",
-      "market": "OTC",
-      "symbol": "3672.TWO",
-      "fastestDisposal": "12-02 第1次2分",
-      "daysUntilDisposal": 2,
-      "price": 8.15,
-      "bbPosition": -9.21,
-      "smaSlopePct": -1.87,
-      "upperSlopePct": -0.37,
-      "score": 0,
-      "level": "C",
-      "institutionalNetLots": null,
-      "institutionalDateRange": null,
-      "institutionalDayCount": null
-    },
-    {
       "ticker": "6225",
       "name": "天瀚",
       "market": "Listed",
@@ -177,38 +126,21 @@
       "upperSlopePct": -0.99,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": -42,
-      "institutionalDateRange": "20261118~20261130",
-      "institutionalDayCount": 5
+      "institutionalNetLots": -92,
+      "institutionalDateRange": "20261119~20261127",
+      "institutionalDayCount": 4
     },
     {
-      "ticker": "2305",
-      "name": "全友",
-      "market": "Listed",
-      "symbol": "2305.TW",
-      "fastestDisposal": "11-27",
-      "daysUntilDisposal": -3,
-      "price": 33.05,
-      "bbPosition": -3.04,
-      "smaSlopePct": -2.27,
-      "upperSlopePct": -3.51,
-      "score": 0,
-      "level": "C",
-      "institutionalNetLots": 1583,
-      "institutionalDateRange": "20261118~20261130",
-      "institutionalDayCount": 5
-    },
-    {
-      "ticker": "6538",
-      "name": "倉和",
+      "ticker": "3691",
+      "name": "碩禾",
       "market": "OTC",
-      "symbol": "6538.TWO",
-      "fastestDisposal": "11-27",
-      "daysUntilDisposal": -3,
-      "price": 207.5,
-      "bbPosition": -4,
-      "smaSlopePct": -1.34,
-      "upperSlopePct": -0.68,
+      "symbol": "3691.TWO",
+      "fastestDisposal": "12-03 第2次2分",
+      "daysUntilDisposal": 3,
+      "price": 125,
+      "bbPosition": 1.19,
+      "smaSlopePct": -0.83,
+      "upperSlopePct": -1.41,
       "score": 0,
       "level": "C",
       "institutionalNetLots": null,
@@ -313,9 +245,9 @@
       "upperSlopePct": -2.21,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": 812,
-      "institutionalDateRange": "20261118~20261130",
-      "institutionalDayCount": 5
+      "institutionalNetLots": 831,
+      "institutionalDateRange": "20261119~20261127",
+      "institutionalDayCount": 4
     },
     {
       "ticker": "4526",
@@ -330,9 +262,9 @@
       "upperSlopePct": -1.08,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": 1575,
-      "institutionalDateRange": "20261118~20261130",
-      "institutionalDayCount": 5
+      "institutionalNetLots": -1421,
+      "institutionalDateRange": "20261119~20261127",
+      "institutionalDayCount": 4
     },
     {
       "ticker": "4927",
@@ -347,9 +279,9 @@
       "upperSlopePct": -0.68,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": -3593,
-      "institutionalDateRange": "20261118~20261130",
-      "institutionalDayCount": 5
+      "institutionalNetLots": -1774,
+      "institutionalDateRange": "20261119~20261127",
+      "institutionalDayCount": 4
     },
     {
       "ticker": "6451",
@@ -364,9 +296,9 @@
       "upperSlopePct": -3.83,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": 302,
-      "institutionalDateRange": "20261118~20261130",
-      "institutionalDayCount": 5
+      "institutionalNetLots": -117,
+      "institutionalDateRange": "20261119~20261127",
+      "institutionalDayCount": 4
     },
     {
       "ticker": "6715",
@@ -381,9 +313,9 @@
       "upperSlopePct": -1.83,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": 93,
-      "institutionalDateRange": "20261118~20261130",
-      "institutionalDayCount": 5
+      "institutionalNetLots": -37,
+      "institutionalDateRange": "20261119~20261127",
+      "institutionalDayCount": 4
     },
     {
       "ticker": "8021",
@@ -398,9 +330,9 @@
       "upperSlopePct": -3.6,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": -774,
-      "institutionalDateRange": "20261118~20261130",
-      "institutionalDayCount": 5
+      "institutionalNetLots": -989,
+      "institutionalDateRange": "20261119~20261127",
+      "institutionalDayCount": 4
     },
     {
       "ticker": "8042",
@@ -432,9 +364,9 @@
       "upperSlopePct": -2.65,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": 618,
-      "institutionalDateRange": "20261118~20261130",
-      "institutionalDayCount": 5
+      "institutionalNetLots": 174,
+      "institutionalDateRange": "20261119~20261127",
+      "institutionalDayCount": 4
     },
     {
       "ticker": "3443",
@@ -449,9 +381,9 @@
       "upperSlopePct": -0.84,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": -19,
-      "institutionalDateRange": "20261118~20261130",
-      "institutionalDayCount": 5
+      "institutionalNetLots": 175,
+      "institutionalDateRange": "20261119~20261127",
+      "institutionalDayCount": 4
     },
     {
       "ticker": "3693",
@@ -500,9 +432,9 @@
       "upperSlopePct": -1.7,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": -7870,
-      "institutionalDateRange": "20261118~20261130",
-      "institutionalDayCount": 5
+      "institutionalNetLots": -6163,
+      "institutionalDateRange": "20261119~20261127",
+      "institutionalDayCount": 4
     },
     {
       "ticker": "3532",
@@ -517,9 +449,9 @@
       "upperSlopePct": -4.29,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": 1617,
-      "institutionalDateRange": "20261118~20261130",
-      "institutionalDayCount": 5
+      "institutionalNetLots": 191,
+      "institutionalDateRange": "20261119~20261127",
+      "institutionalDayCount": 4
     },
     {
       "ticker": "3593",
@@ -534,8 +466,8 @@
       "upperSlopePct": -0.31,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": -7,
-      "institutionalDateRange": "20261118~20261130",
+      "institutionalNetLots": 4,
+      "institutionalDateRange": "20261119~20261127",
       "institutionalDayCount": 3
     },
     {
