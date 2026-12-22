@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:01:29.123Z",
+  "updatedAt": "2026-12-22T08:34:23.285Z",
   "source": {
     "disposal": "https://chengwaye.com/disposal-forecast",
     "quote": "Yahoo Finance"
@@ -92,8 +92,8 @@
       "upperSlopePct": 4.04,
       "score": 70,
       "level": "B",
-      "institutionalNetLots": 30,
-      "institutionalDateRange": "20261215~20261221",
+      "institutionalNetLots": 32,
+      "institutionalDateRange": "20261214~20261221",
       "institutionalDayCount": 5
     },
     {
@@ -211,8 +211,8 @@
       "upperSlopePct": 4.94,
       "score": 70,
       "level": "B",
-      "institutionalNetLots": 6919,
-      "institutionalDateRange": "20261215~20261221",
+      "institutionalNetLots": 6749,
+      "institutionalDateRange": "20261214~20261221",
       "institutionalDayCount": 5
     },
     {
@@ -279,8 +279,8 @@
       "upperSlopePct": 4.19,
       "score": 70,
       "level": "B",
-      "institutionalNetLots": 269,
-      "institutionalDateRange": "20261215~20261221",
+      "institutionalNetLots": -1733,
+      "institutionalDateRange": "20261214~20261221",
       "institutionalDayCount": 5
     },
     {
@@ -296,8 +296,8 @@
       "upperSlopePct": 0.17,
       "score": 65,
       "level": "B",
-      "institutionalNetLots": 315,
-      "institutionalDateRange": "20261215~20261221",
+      "institutionalNetLots": 103,
+      "institutionalDateRange": "20261214~20261221",
       "institutionalDayCount": 5
     },
     {
@@ -347,8 +347,8 @@
       "upperSlopePct": 0,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": -23,
-      "institutionalDateRange": "20261215~20261221",
+      "institutionalNetLots": 466,
+      "institutionalDateRange": "20261214~20261221",
       "institutionalDayCount": 5
     },
     {
@@ -381,8 +381,8 @@
       "upperSlopePct": -0.82,
       "score": 0,
       "level": "C",
-      "institutionalNetLots": 967,
-      "institutionalDateRange": "20261215~20261221",
+      "institutionalNetLots": 3049,
+      "institutionalDateRange": "20261214~20261221",
       "institutionalDayCount": 5
     },
     {
