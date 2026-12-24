@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:19:02.907Z",
+  "updatedAt": "2026-12-24T08:51:41.108Z",
   "source": {
     "disposal": "https://chengwaye.com/disposal-forecast",
     "quote": "Yahoo Finance"
@@ -41,8 +41,8 @@
       "upperSlopePct": 2.35,
       "score": 90,
       "level": "A",
-      "institutionalNetLots": 1388,
-      "institutionalDateRange": "20261218~20261224",
+      "institutionalNetLots": 812,
+      "institutionalDateRange": "20261215~20261224",
       "institutionalDayCount": 5
     },
     {
@@ -75,8 +75,8 @@
       "upperSlopePct": 3.34,
       "score": 80,
       "level": "A",
-      "institutionalNetLots": 1802,
-      "institutionalDateRange": "20261218~20261224",
+      "institutionalNetLots": 3928,
+      "institutionalDateRange": "20261215~20261224",
       "institutionalDayCount": 5
     },
     {
@@ -126,8 +126,8 @@
       "upperSlopePct": 1.68,
       "score": 70,
       "level": "B",
-      "institutionalNetLots": -381,
-      "institutionalDateRange": "20261218~20261224",
+      "institutionalNetLots": 62,
+      "institutionalDateRange": "20261215~20261224",
       "institutionalDayCount": 5
     },
     {
@@ -194,8 +194,8 @@
       "upperSlopePct": 6.12,
       "score": 70,
       "level": "B",
-      "institutionalNetLots": -515,
-      "institutionalDateRange": "20261218~20261224",
+      "institutionalNetLots": -718,
+      "institutionalDateRange": "20261215~20261224",
       "institutionalDayCount": 5
     },
     {
@@ -296,8 +296,8 @@
       "upperSlopePct": 3.35,
       "score": 50,
       "level": "C",
-      "institutionalNetLots": 174,
-      "institutionalDateRange": "20261218~20261224",
+      "institutionalNetLots": 272,
+      "institutionalDateRange": "20261215~20261224",
       "institutionalDayCount": 5
     },
     {
