@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:51:59.132Z",
+  "updatedAt": "2026-12-31T08:23:29.570Z",
   "source": {
     "disposal": "https://chengwaye.com/disposal-forecast",
     "quote": "Yahoo Finance"
@@ -41,8 +41,8 @@
       "upperSlopePct": 1.46,
       "score": 80,
       "level": "A",
-      "institutionalNetLots": 211,
-      "institutionalDateRange": "20261223~20261230",
+      "institutionalNetLots": 337,
+      "institutionalDateRange": "20261224~20261231",
       "institutionalDayCount": 5
     },
     {
@@ -92,8 +92,8 @@
       "upperSlopePct": 7.5,
       "score": 70,
       "level": "B",
-      "institutionalNetLots": -452,
-      "institutionalDateRange": "20261223~20261230",
+      "institutionalNetLots": 47,
+      "institutionalDateRange": "20261224~20261231",
       "institutionalDayCount": 5
     },
     {
@@ -160,8 +160,8 @@
       "upperSlopePct": 3.93,
       "score": 70,
       "level": "B",
-      "institutionalNetLots": 394,
-      "institutionalDateRange": "20261223~20261230",
+      "institutionalNetLots": 893,
+      "institutionalDateRange": "20261224~20261231",
       "institutionalDayCount": 5
     },
     {
@@ -245,8 +245,8 @@
       "upperSlopePct": 6.99,
       "score": 70,
       "level": "B",
-      "institutionalNetLots": -39,
-      "institutionalDateRange": "20261223~20261230",
+      "institutionalNetLots": 385,
+      "institutionalDateRange": "20261224~20261231",
       "institutionalDayCount": 5
     },
     {
@@ -262,8 +262,8 @@
       "upperSlopePct": 7.92,
       "score": 70,
       "level": "B",
-      "institutionalNetLots": 194,
-      "institutionalDateRange": "20261223~20261230",
+      "institutionalNetLots": 261,
+      "institutionalDateRange": "20261224~20261231",
       "institutionalDayCount": 4
     },
     {
@@ -313,8 +313,8 @@
       "upperSlopePct": 4.79,
       "score": 70,
       "level": "B",
-      "institutionalNetLots": 36515,
-      "institutionalDateRange": "20261223~20261230",
+      "institutionalNetLots": 13894,
+      "institutionalDateRange": "20261224~20261231",
       "institutionalDayCount": 5
     },
     {
@@ -347,8 +347,8 @@
       "upperSlopePct": 0.4,
       "score": 65,
       "level": "B",
-      "institutionalNetLots": -1406,
-      "institutionalDateRange": "20261223~20261230",
+      "institutionalNetLots": -1761,
+      "institutionalDateRange": "20261224~20261231",
       "institutionalDayCount": 5
     }
   ]
